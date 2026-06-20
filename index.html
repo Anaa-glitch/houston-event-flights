@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Houston Event — Investor Flights (Nonstop, Per Airline)</title>
+<style>
+  :root { --bg:#0a0e1a; --panel:#121829; --accent:#00e5ff; --accent2:#ff2d78; --text:#e8eefc; --muted:#7c89a8; --green:#2dffb0; --gold:#ffd24d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.45; padding:32px; max-width:1000px; margin:0 auto;
+         background-image:radial-gradient(circle at 20% 0%,rgba(0,229,255,.06),transparent 40%),radial-gradient(circle at 80% 20%,rgba(255,45,120,.06),transparent 40%); }
+  h1 { font-size:1.9rem; letter-spacing:.5px; background:linear-gradient(90deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:4px; }
+  .sub { color:var(--muted); font-size:.9rem; margin-bottom:8px; }
+  .badge { display:inline-block; background:rgba(0,229,255,.12); border:1px solid var(--accent); color:var(--accent); padding:3px 12px; border-radius:20px; font-size:.8rem; font-weight:600; margin-bottom:22px; letter-spacing:.5px; }
+  h2 { margin:24px 0 8px; font-size:1.15rem; border-left:3px solid var(--accent); padding-left:10px; }
+  h2 .route { color:var(--muted); font-size:.85rem; font-weight:400; }
+  table { width:100%; border-collapse:collapse; background:var(--panel); border-radius:10px; overflow:hidden; margin-bottom:16px; font-size:.9rem; }
+  th { background:#1a2238; color:var(--accent); text-align:left; padding:9px 12px; font-weight:600; }
+  td { padding:9px 12px; border-top:1px solid #1e2740; }
+  tr:hover td { background:#161e33; }
+  .price { font-weight:700; color:var(--green); white-space:nowrap; }
+  .best td { background:rgba(45,255,176,.07); }
+  .best .tag { display:inline-block; background:var(--green); color:#012; font-size:.68rem; font-weight:700; padding:1px 7px; border-radius:10px; margin-left:6px; vertical-align:middle; }
+  .none { color:var(--muted); font-style:italic; }
+  .grand { background:var(--panel); border:2px solid var(--accent); border-radius:10px; padding:16px 20px; margin:20px 0; font-size:1.15rem; }
+  .grand b { color:var(--gold); font-size:1.4rem; }
+  a.book { display:inline-block; background:linear-gradient(90deg,var(--accent),#0099cc); color:#001018; text-decoration:none; padding:6px 13px; border-radius:6px; font-weight:600; font-size:.82rem; margin:4px 6px 4px 0; }
+  .links-block { background:var(--panel); border-radius:10px; padding:14px; margin-bottom:12px; }
+  .links-block strong { color:var(--accent); display:block; margin-bottom:6px; font-size:.9rem; }
+  .note { color:var(--muted); font-size:.8rem; margin-top:16px; font-style:italic; }
+  .itin th { background:#1a2238; }
+  .itin td { font-size:.88rem; }
+</style>
+</head>
+<body>
+
+<h1>✈️ Houston Event — Investor Flights</h1>
+<div class="sub">Event: Thursday, June 25, 2026 · Houston, TX (IAH) &nbsp;|&nbsp; Economy · prices incl. taxes · pulled Jun 19, 2026</div>
+<span class="badge">NONSTOP ONLY · ALL AIRLINE OPTIONS PER PERSON</span>
+
+<!-- ITINERARY -->
+<h2>📋 Who Goes Where & When</h2>
+<table class="itin">
+<tr><th>Traveler</th><th>Origin</th><th>Arrive Houston</th><th>Depart Houston</th><th>Return To</th></tr>
+<tr><td>Armando R. Ocando</td><td>Raleigh (RDU)</td><td>Wed Jun 24</td><td>Fri Jun 27</td><td>Pittsburgh (PIT)</td></tr>
+<tr><td>Armando A. Ocando</td><td>Pittsburgh (PIT)</td><td>Tue Jun 23</td><td>Fri Jun 27</td><td>Pittsburgh (PIT)</td></tr>
+<tr><td>Kelly Kennedy</td><td>Miami (MIA)</td><td>Wed Jun 24</td><td>Fri or Sat (Jun 26/27)</td><td>Miami (MIA)</td></tr>
+<tr><td>Tyler Peters</td><td>Cincinnati (CVG)</td><td>Wed Jun 24 · 6:35 AM United nonstop</td><td>Fri Jun 26</td><td>Cincinnati (CVG)</td></tr>
+<tr><td>John Laskey</td><td>Raleigh (RDU)</td><td>Wed Jun 24</td><td>Fri Jun 27</td><td>Raleigh (RDU)</td></tr>
+</table>
+<p class="note">Per spreadsheet. Armando A. routing (PIT, arrive Tue Jun 23) per verbal instruction — sheet row was blank. Kristin (TBC) skipped.</p>
+
+<!-- ARMANDO R -->
+<h2>Armando R. Ocando <span class="route">· RDU→IAH (Wed Jun 24) + IAH→PIT (Fri Jun 27) — two one-ways</span></h2>
+<table>
+<tr><th>Leg</th><th>Airline</th><th>Time</th><th>Price</th></tr>
+<tr class="best"><td>RDU→IAH</td><td>Frontier <span class="tag">CHEAPEST</span></td><td>10:14 AM – 12:12 PM</td><td class="price">$278</td></tr>
+<tr><td>RDU→IAH</td><td>United</td><td>nonstop AM</td><td class="price">$574</td></tr>
+<tr class="best"><td>IAH→PIT</td><td>United <span class="tag">ONLY NONSTOP</span></td><td>12:00 PM – 3:56 PM (or 8:03 PM)</td><td class="price">$424</td></tr>
+<tr style="border-top:2px solid var(--accent)"><td colspan="3"><b>Cheapest nonstop combo</b></td><td class="price" style="color:var(--gold)">$702</td></tr>
+</table>
+
+<!-- ARMANDO A -->
+<h2>Armando A. Ocando <span class="route">· PIT↔IAH round trip — in Tue Jun 23 / out Fri Jun 27</span></h2>
+<table>
+<tr><th>Airline</th><th>Times</th><th>Price</th></tr>
+<tr class="best"><td>United <span class="tag">ONLY NONSTOP</span></td><td>6:15 AM / 1:05 PM / 5:02 PM</td><td class="price">$970</td></tr>
+<tr><td colspan="3" class="none">No other carrier offers nonstop PIT↔IAH service.</td></tr>
+</table>
+
+<!-- KELLY -->
+<h2>Kelly Kennedy <span class="route">· MIA↔IAH round trip — Jun 24 / Jun 27</span></h2>
+<table>
+<tr><th>Airline</th><th>Times</th><th>Price</th></tr>
+<tr class="best"><td>American <span class="tag">CHEAPEST · incl. carry-on</span></td><td>8:41 AM – 10:28 AM</td><td class="price">$417</td></tr>
+<tr class="best"><td>United</td><td>12:29 PM – 2:23 PM</td><td class="price">$417</td></tr>
+</table>
+
+<!-- TYLER -->
+<h2>Tyler Peters <span class="route">· CVG↔IAH round trip — in Wed Jun 24 / out Fri Jun 26</span></h2>
+<table>
+<tr><th>Airline</th><th>Times</th><th>Price</th></tr>
+<tr class="best"><td>United <span class="tag">ONLY NONSTOP · matches sheet (6:35 AM)</span></td><td>6:35 AM – 8:11 AM (also 11:52 AM, 5:00 PM)</td><td class="price">$793</td></tr>
+<tr><td colspan="3" class="none">United is the only nonstop carrier from Cincinnati. Sheet specified "CVG, 6:35 am United, nonstop" — confirmed available.</td></tr>
+</table>
+
+<!-- JOHN -->
+<h2>John Laskey <span class="route">· RDU↔IAH round trip — Jun 24 / Jun 27</span></h2>
+<table>
+<tr><th>Airline</th><th>Times</th><th>Price</th></tr>
+<tr class="best"><td>Frontier <span class="tag">CHEAPEST</span></td><td>10:14 AM – 12:12 PM</td><td class="price">$463</td></tr>
+<tr><td>United</td><td>6:30 AM / 12:45 PM / 4:51 PM</td><td class="price">$1,050</td></tr>
+</table>
+
+<div class="grand">
+🏁 <b>GRAND TOTAL (cheapest nonstop per person): $3,345</b><br>
+<span style="font-size:.85rem;color:var(--muted)">Armando R. $702 + Armando A. $970 + Kelly $417 + Tyler $793 + John $463</span>
+</div>
+
+<h2>🔗 Booking Links <span class="route">(Google Flights — live, nonstop-filtered)</span></h2>
+
+<div class="links-block">
+<strong>Armando R. Ocando — one-ways (returns to Pittsburgh)</strong>
+<a class="book" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA2LTI0agcIARIDUkRVcgcIARIDSUFI&hl=en&curr=USD" target="_blank">RDU → IAH · Jun 24</a>
+<a class="book" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA2LTI3agcIARIDSUFIcgcIARIDUElU&hl=en&curr=USD" target="_blank">IAH → PIT · Jun 27</a>
+</div>
+
+<div class="links-block">
+<strong>Armando A. Ocando — round trip (in Tue Jun 23)</strong>
+<a class="book" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA2LTIzagcIARIDUElUcgcIARIDSUFIGh4SCjIwMjYtMDYtMjdqBwgBEgNJQUhyBwgBEgNQSVRwAYIBCwj___________8BQAFIAZgBAQ&hl=en&curr=USD" target="_blank">PIT ↔ IAH · Jun 23 / Jun 27 (nonstop)</a>
+</div>
+
+<div class="links-block">
+<strong>Kelly Kennedy — round trip</strong>
+<a class="book" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA2LTI0agcIARIDTUlBcgcIARIDSUFIGh4SCjIwMjYtMDYtMjdqBwgBEgNJQUhyBwgBEgNNSUFwAYIBCwj___________8BQAFIAZgBAQ&hl=en&curr=USD" target="_blank">MIA ↔ IAH · Jun 24 / Jun 27 (nonstop)</a>
+</div>
+
+<div class="links-block">
+<strong>Tyler Peters — round trip (CVG · in Jun 24 / out Jun 26)</strong>
+<a class="book" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA2LTI0agcIARIDQ1ZHcgcIARIDSUFIGh4SCjIwMjYtMDYtMjZqBwgBEgNJQUhyBwgBEgNDVkdwAYIBCwj___________8BQAFIAZgBAQ&hl=en&curr=USD" target="_blank">CVG ↔ IAH · Jun 24 / Jun 26 (nonstop)</a>
+</div>
+
+<div class="links-block">
+<strong>John Laskey — round trip</strong>
+<a class="book" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA2LTI0agcIARIDUkRVcgcIARIDSUFIGh4SCjIwMjYtMDYtMjdqBwgBEgNJQUhyBwgBEgNSRFVwAYIBCwj___________8BQAFIAZgBAQ&hl=en&curr=USD" target="_blank">RDU ↔ IAH · Jun 24 / Jun 27 (nonstop)</a>
+</div>
+
+<p class="note">All prices are round-trip economy per person (except Armando R., shown as two one-ways). "CHEAPEST" / "ONLY NONSTOP" tags flag the recommended pick. Links pre-filtered to nonstop — click Reload if a page shows "No results." Prices fluctuate daily; book soon.</p>
+
+</body>
+</html>
